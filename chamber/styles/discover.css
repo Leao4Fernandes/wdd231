@@ -1,0 +1,161 @@
+/* ========================================
+    DISCOVER PAGE
+    Uses the colour variables from base.css
+======================================== */
+
+.discover-page {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: var(--space-2);
+}
+
+.discover-page h1 {
+    margin-bottom: var(--space-2);
+    font-size: 1.6rem;
+    color: var(--color-heading);
+}
+
+/* ----- Visit message ----- */
+
+.visit-message {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-1);
+    margin-bottom: var(--space-3);
+    padding: 0.75rem 1rem;
+    background-color: var(--color-card);
+    border-left: 6px solid var(--color-primary);
+    border-radius: var(--card-radius);
+}
+
+.visit-message[hidden] {
+    display: none;
+}
+
+.close-visit {
+    width: 44px;
+    height: 44px;
+    font-size: 1.5rem;
+    background: transparent;
+    border: 0;
+    cursor: pointer;
+}
+
+/* ========================================
+    GRID AREAS – SMALL (320px to 640px)
+    One card per row
+======================================== */
+
+.discover-grid {
+    display: grid;
+    gap: var(--space-2);
+    grid-template-columns: 1fr;
+    grid-template-areas:
+        "card1"
+        "card2"
+        "card3"
+        "card4"
+        "card5"
+        "card6"
+        "card7"
+        "card8";
+}
+
+.discover-card {
+    display: grid;
+    gap: var(--space-1);
+    align-content: start;
+    padding: var(--space-2);
+    background-color: #ffffff;
+    border-radius: var(--card-radius);
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.2);
+}
+
+.discover-card h2 {
+    font-size: 1.2rem;
+    color: var(--color-heading);
+}
+
+.discover-card figure {
+    overflow: hidden;
+    border-radius: var(--card-radius);
+}
+
+.discover-card img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 3 / 2;
+    object-fit: cover;
+}
+
+.discover-card address {
+    font-size: 0.85rem;
+    color: var(--color-muted);
+}
+
+.discover-card p {
+    font-size: 0.95rem;
+    line-height: 1.5;
+}
+
+.discover-card button {
+    justify-self: start;
+    min-height: 44px;
+    padding: 0.5rem 1.25rem;
+    font-weight: 600;
+    color: var(--color-text);
+    background-color: var(--color-primary-dark);
+    border: 1px solid var(--color-border);
+    border-radius: var(--card-radius);
+    cursor: pointer;
+}
+
+.discover-card button:hover {
+    background-color: var(--color-primary);
+}
+
+/* ========================================
+    GRID AREAS – MEDIUM (641px to 1024px)
+    Featured card across the top, then pairs,
+    and a wide card at the end
+======================================== */
+
+@media (min-width: 641px) {
+    .discover-grid {
+        grid-template-columns: 1fr 1fr;
+        grid-template-areas:
+            "card1 card1"
+            "card2 card3"
+            "card4 card5"
+            "card6 card7"
+            "card8 card8";
+    }
+
+    /* Hover effect – not applied on mobile */
+    .discover-card img {
+        transition: transform 0.4s ease, filter 0.4s ease;
+    }
+
+    .discover-card img:hover {
+        transform: scale(1.08);
+        filter: brightness(1.1) saturate(1.2);
+    }
+}
+
+/* ========================================
+    GRID AREAS – LARGE (1025px and above)
+    Large featured card on the left,
+    smaller cards around it
+======================================== */
+
+@media (min-width: 1025px) {
+    .discover-grid {
+        grid-template-columns: repeat(4, 1fr);
+        grid-template-areas:
+            "card1 card1 card2 card3"
+            "card1 card1 card4 card5"
+            "card6 card7 card8 card8";
+    }
+}
