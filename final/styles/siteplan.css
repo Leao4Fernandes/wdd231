@@ -1,0 +1,128 @@
+
+:root {
+  --pitch: #1E5631;   /* header, nav, headings */
+  --stripe: #225E36;  /* lighter mown-grass stripe */
+  --deep: #14452F;    /* footer, hover */
+  --chalk: #F7F7F2;   /* page background, text on green */
+  --gold: #F2C14E;    /* buttons, badges, favorites */
+  --text: #222222;    /* body text */
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Barlow", sans-serif;
+  font-size: 1rem;
+  line-height: 1.6;
+  background-color: var(--chalk);
+  color: var(--text);
+}
+
+/* ---------- Headings (jersey lettering look) ---------- */
+h1, h2, h3, nav, .heading-sample {
+  font-family: "Barlow Condensed", sans-serif;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+h2 {
+  color: var(--pitch);
+  border-bottom: 3px solid var(--gold);
+  padding-bottom: 0.25rem;
+}
+
+/* ---------- Header: rugby pitch stripes + chalk line ---------- */
+header {
+  background: repeating-linear-gradient(
+    90deg,
+    var(--pitch) 0 60px,
+    var(--stripe) 60px 120px
+  );
+  color: var(--chalk);
+  border-bottom: 4px solid var(--chalk);
+  text-align: center;
+  padding: 1.5rem 1rem;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2rem;
+}
+
+/* ---------- Main content ---------- */
+main {
+  max-width: 900px;
+  margin: auto;
+  padding: 1rem;
+}
+
+section {
+  margin-bottom: 2rem;
+}
+
+/* ---------- Color swatches ---------- */
+.swatches {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.swatch {
+  width: 150px;
+  padding: 2rem 1rem;
+  border: 1px solid var(--text);
+  text-align: center;
+  font-weight: 600;
+}
+
+.pitch { background-color: var(--pitch); color: var(--chalk); }
+.deep  { background-color: var(--deep);  color: var(--chalk); }
+.chalk { background-color: var(--chalk); color: var(--text); }
+.gold  { background-color: var(--gold);  color: var(--pitch); }
+.text  { background-color: var(--text);  color: var(--chalk); }
+
+/* ---------- Typography samples ---------- */
+.heading-sample {
+  font-size: 1.5rem;
+  color: var(--pitch);
+}
+
+/* ---------- Wireframe images ---------- */
+img {
+  max-width: 100%;
+  height: auto;
+  border: 1px solid var(--text);
+}
+
+/* ---------- Links ---------- */
+a {
+  color: var(--pitch);
+  font-weight: 600;
+}
+
+a:hover {
+  color: var(--deep);
+}
+
+/* ---------- Footer ---------- */
+footer {
+  background-color: var(--deep);
+  color: var(--chalk);
+  text-align: center;
+  padding: 1rem;
+}
+
+footer p {
+  margin: 0;
+}
+
+/* ---------- Larger screens ---------- */
+@media (min-width: 700px) {
+  header h1 {
+    font-size: 2.75rem;
+  }
+}
