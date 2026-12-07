@@ -1,0 +1,19 @@
+.trial-form fieldset {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    border: 2px solid var(--pitch);
+    margin-bottom: 1rem;
+}
+
+.trial-form input,
+.trial-form select {
+    padding: 0.5rem;
+    font: inherit;
+}
+
+.trial-form button {
+    border: none;
+    cursor: pointer;
+    font: inherit;
+}

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home page | Find your scrum!</title>
+    <meta name="description"
+        content="Find your scrum website that helps young people find the suitable rugby club for them.">
+    <meta name="author" content="Leão Fernandes">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600&family=Barlow+Condensed:wght@700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles/base.css">
+    <link rel="stylesheet" href="styles/home.css">
+    <script src="scripts/base.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <a href="index.html" class="site-name">Find your scrum</a>
+        <button id="ham-btn" class="hamburguer" type="button" aria-label="Toggle navigation" aria-controls="nav-bar"
+            aria-expanded="false"></button>
+    </header>
+    <nav id="nav-bar" class="navigation" aria-label="Main navigation">
+        <ul>
+            <li class="current"><a href="index.html" aria-current="page">Home</a></li>
+            <li><a href="clubs.html">Clubs</a></li>
+            <li><a href="trial.html">Try a Session</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section class="hero">
+            <picture>
+                <source media="(max-width: 640px)" srcset="images/hero-small.webp">
+                <img src="images/hero.webp" alt="Rugby pitch with goalposts and a rugby ball" width="1200" height="600">
+            </picture>
+            <h1>Find Your Place on the Pitch</h1>
+            <p>Never played rugby before? That's okay. Rugby is a sport for every size, speed and personality, and every
+                player starts as a beginner. Find Your Scrum helps young players and their parents find clubs nearby,
+                see which age groups they train, and know which ones welcome newcomers.</p>
+            <a href="clubs.html" class="btn">Find a Club</a>
+        </section>
+
+        <section class="benefits">
+            <h2>Why Play Rugby?</h2>
+
+            <article class="benefit">
+                <h3>Fitness</h3>
+                <p>Rugby builds strength, speed and endurance while you have fun with your team.</p>
+            </article>
+
+            <article class="benefit">
+                <h3>Teamwork</h3>
+                <p>No one scores a try alone. Every pass, tackle and scrum depends on the players around you.</p>
+            </article>
+
+            <article class="benefit">
+                <h3>Discipline</h3>
+                <p>Rugby teaches respect for teammates, opponents and the referee, and the commitment to train every
+                    week.</p>
+            </article>
+
+        </section>
+
+        <section class="featured">
+            <h2>Club of the Month</h2>
+            <article class="club-card">
+                <h3>São Miguel</h3>
+                <p>Alvalade</p>
+                <p>Seniors</p>
+                <p>Senior team of São Miguel Bulldogs, have just won the championship.</p>
+            </article>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <p class="copyright">
+            © <span id="currentyear"></span>
+            Leão Fernandes | Portugal
+        </p>
+
+        <p id="lastModified" class="last-modified"></p>
+    </footer>
+</body>
+
+</html>

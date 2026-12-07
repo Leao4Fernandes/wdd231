@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trial page | Find your scrum!</title>
+    <meta name="description"
+        content="Book a free trial session at a youth rugby club near you with Find your scrum.">
+    <meta name="author" content="Leão Fernandes">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600&family=Barlow+Condensed:wght@700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles/base.css">
+    <link rel="stylesheet" href="styles/home.css">
+    <script src="scripts/base.js" defer></script>
+    <link rel="stylesheet" href="styles/trial.css">
+    <script src="scripts/trial.js" type="module"></script>
+</head>
+
+<body>
+    <header>
+        <a href="index.html" class="site-name">Find your scrum</a>
+        <button id="ham-btn" class="hamburguer" type="button" aria-label="Toggle navigation" aria-controls="nav-bar"
+            aria-expanded="false"></button>
+    </header>
+    <nav id="nav-bar" class="navigation" aria-label="Main navigation">
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="clubs.html">Clubs</a></li>
+            <li class="current"><a href="trial.html" aria-current="page">Try a Session</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <h1>Book a Free Trial Session</h1>
+        <p>Fill in the form and the club will contact you to arrange your first training.</p>
+
+        <form action="confirmation.html" method="get" class="trial-form">
+            <fieldset>
+                <legend>Personal Information</legend>
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" required>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="phone">Phone:</label>
+                <input type="tel" id="phone" name="phone" required>
+            </fieldset>
+
+            <fieldset>
+                <legend>Session Details</legend>
+                <label for="club">Rugby Club:</label>
+                <select id="club" name="club" required>
+                    <option value="">Select a club</option>
+                </select>
+
+                <label for="date">Preferred Date:</label>
+                <input type="date" id="date" name="date" required>
+
+                <label for="time">Preferred Time:</label>
+                <input type="time" id="time" name="time" required>
+            </fieldset>
+
+            <button type="submit" class="btn">Register for Trial Session</button>
+        </form>
+    </main>
+    <footer class="site-footer">
+        <p class="copyright">
+            © <span id="currentyear"></span>
+            Leão Fernandes | Portugal
+        </p>
+
+        <p id="lastModified" class="last-modified"></p>
+    </footer>
+</body>
+
+</html>

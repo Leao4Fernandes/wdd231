@@ -1,0 +1,51 @@
+/* ----- Card grid ----- */
+.clubs-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 1rem;
+    margin-top: 1.5rem;
+}
+
+/* ----- Badge ----- */
+.badge {
+    display: inline-block;
+    padding: 0.25rem 0.75rem;
+    border-radius: 999px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    background-color: #e0e0e0;
+    color: var(--text);
+}
+
+.badge-yes {
+    background-color: var(--gold);
+}
+
+.club-card {
+    background-color: #ffffff;
+    padding: 1rem;
+    border-top: 4px solid var(--pitch);
+    cursor: pointer;
+}
+
+.club-card h2 {
+    color: var(--pitch);
+    font-size: 1.3rem;
+    margin-top: 0;
+}
+
+.filters {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.fav-btn {
+    float: right;
+    background: none;
+    border: none;
+    font-size: 1.5rem;
+    color: var(--gold);
+    cursor: pointer;
+}

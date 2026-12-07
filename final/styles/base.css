@@ -1,0 +1,174 @@
+:root {
+    --pitch: #1E5631;
+    /* header, nav, headings */
+    --stripe: #225E36;
+    /* lighter mown-grass stripe */
+    --deep: #14452F;
+    /* footer, hover */
+    --chalk: #F7F7F2;
+    /* page background, text on green */
+    --gold: #F2C14E;
+    /* buttons, badges, favorites */
+    --text: #222222;
+    /* body text */
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Barlow", sans-serif;
+    font-size: 1rem;
+    line-height: 1.6;
+    background-color: var(--chalk);
+    color: var(--text);
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: repeating-linear-gradient(90deg,
+            var(--pitch) 0 60px,
+            var(--stripe) 60px 120px);
+    color: var(--chalk);
+    border-bottom: 4px solid var(--chalk);
+    padding: 1.5rem 1rem;
+}
+
+.site-name {
+    color: var(--chalk);
+    text-decoration: none;
+    font-size: 2rem;
+    font-family: "Barlow Condensed", sans-serif;
+    font-weight: 700;
+}
+
+h1,
+h2,
+h3,
+nav {
+    font-family: "Barlow Condensed", sans-serif;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* ========================================
+   3. HAMBURGER BUTTON
+======================================== */
+
+.hamburguer {
+    display: grid;
+    place-items: center;
+    width: 56px;
+    height: 56px;
+    padding: 0;
+    color: var(--chalk);
+    background: transparent;
+    border: 0;
+    cursor: pointer;
+}
+
+.hamburguer::before {
+    content: "\2630";
+    font-size: 2.5rem;
+    line-height: 1;
+}
+
+.hamburguer.show::before {
+    content: "\00D7";
+    font-size: 2.5rem;
+}
+
+.hamburguer:hover {
+    background-color: var(--deep);
+}
+
+.navigation {
+    display: none;
+    background-color: var(--pitch);
+}
+
+.navigation.show {
+    display: block;
+}
+
+.navigation ul {
+    display: flex;
+    flex-direction: column;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.navigation a {
+    display: block;
+    padding: 0.75rem 1rem;
+    color: var(--chalk);
+    text-decoration: none;
+    border-bottom: 1px solid var(--deep);
+    transition: background-color 0.2s ease;
+    font-size: 1.5rem;
+}
+
+.navigation li.current a {
+    background-color: var(--deep);
+}
+
+.navigation a:hover {
+    background-color: var(--deep);
+}
+
+.site-footer {
+    background-color: var(--deep);
+    color: var(--chalk);
+    text-align: center;
+    padding: 1rem;
+}
+
+.last-modified {
+    font-size: 0.8rem;
+    opacity: 0.8;
+    color: var(--chalk);
+}
+
+/* ========================================
+   LARGER SCREENS
+======================================== */
+
+@media only screen and (min-width: 640px) {
+
+    .hamburguer {
+        display: none;
+    }
+
+    /* NAVIGATION */
+
+    .navigation,
+    .navigation.show {
+        display: block;
+    }
+
+    .navigation ul {
+        flex-direction: row;
+    }
+
+    .navigation a {
+        border-bottom: none;
+    }
+
+    .site-name {
+        font-size: 3.5rem;
+    }
+}
+
+
+.hero picture,
+.hero img {
+    display: block;
+    width: 100%;
+    height: auto;
+}

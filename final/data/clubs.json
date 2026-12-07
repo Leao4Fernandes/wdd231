@@ -1,0 +1,300 @@
+{
+  "clubs": [
+    {
+      "id": 1,
+      "name": "São Miguel Bulldogs",
+      "city": "Lisbon",
+      "ageGroups": [
+        "U8",
+        "U10",
+        "U12",
+        "U14",
+        "U16",
+        "U18"
+      ],
+      "trainingDays": "Tuesday and Thursday, 18:30",
+      "beginners": true,
+      "address": "Estádio Universitário, Lisboa",
+      "coach": "youth@sao-miguel-bulldogs.example.pt",
+      "fees": "€25 / month",
+      "description": "A friendly club with strong youth teams and a long tradition of welcoming first-time players."
+    },
+    {
+      "id": 2,
+      "name": "GD Direito",
+      "city": "Lisbon",
+      "ageGroups": [
+        "U10",
+        "U12",
+        "U14",
+        "U16",
+        "U18"
+      ],
+      "trainingDays": "Monday, Wednesday and Friday, 18:00",
+      "beginners": true,
+      "address": "Parque de Monsanto, Lisboa",
+      "coach": "youth@gd-direito.example.pt",
+      "fees": "€30 / month",
+      "description": "One of the most successful clubs in Portugal, with a large youth academy and experienced coaches."
+    },
+    {
+      "id": 3,
+      "name": "CDUL",
+      "city": "Lisbon",
+      "ageGroups": [
+        "U14",
+        "U16",
+        "U18"
+      ],
+      "trainingDays": "Tuesday and Thursday, 19:00",
+      "beginners": false,
+      "address": "Estádio Universitário, Lisboa",
+      "coach": "youth@cdul.example.pt",
+      "fees": "€35 / month",
+      "description": "A university club with a demanding training program, best for players who already have some experience."
+    },
+    {
+      "id": 4,
+      "name": "Belenenses Rugby",
+      "city": "Lisbon",
+      "ageGroups": [
+        "U8",
+        "U10",
+        "U12",
+        "U14",
+        "U16"
+      ],
+      "trainingDays": "Wednesday and Friday, 18:00",
+      "beginners": true,
+      "address": "Estádio do Restelo, Lisboa",
+      "coach": "youth@belenenses-rugby.example.pt",
+      "fees": "€25 / month",
+      "description": "A historic club in Belém with a fun mini-rugby program for young beginners."
+    },
+    {
+      "id": 5,
+      "name": "Agronomia Rugby",
+      "city": "Lisbon",
+      "ageGroups": [
+        "U12",
+        "U14",
+        "U16",
+        "U18"
+      ],
+      "trainingDays": "Monday and Thursday, 18:30",
+      "beginners": true,
+      "address": "Tapada da Ajuda, Lisboa",
+      "coach": "youth@agronomia-rugby.example.pt",
+      "fees": "€30 / month",
+      "description": "Trains in the green space of Tapada da Ajuda and is known for its family atmosphere."
+    },
+    {
+      "id": 6,
+      "name": "Técnico Rugby",
+      "city": "Lisbon",
+      "ageGroups": [
+        "U16",
+        "U18"
+      ],
+      "trainingDays": "Tuesday and Friday, 19:30",
+      "beginners": false,
+      "address": "Instituto Superior Técnico, Lisboa",
+      "coach": "youth@tecnico-rugby.example.pt",
+      "fees": "€20 / month",
+      "description": "A competitive club linked to the university, focused on older youth players."
+    },
+    {
+      "id": 7,
+      "name": "Cascais Rugby",
+      "city": "Cascais",
+      "ageGroups": [
+        "U6",
+        "U8",
+        "U10",
+        "U12",
+        "U14",
+        "U16",
+        "U18"
+      ],
+      "trainingDays": "Tuesday and Thursday, 18:00",
+      "beginners": true,
+      "address": "Complexo Desportivo de Cascais, Cascais",
+      "coach": "youth@cascais-rugby.example.pt",
+      "fees": "€30 / month",
+      "description": "A growing club by the coast with teams for every age, from the smallest kids to U18."
+    },
+    {
+      "id": 8,
+      "name": "CDUP Rugby",
+      "city": "Porto",
+      "ageGroups": [
+        "U10",
+        "U12",
+        "U14",
+        "U16",
+        "U18"
+      ],
+      "trainingDays": "Monday and Wednesday, 18:30",
+      "beginners": true,
+      "address": "Estádio Universitário do Porto, Porto",
+      "coach": "youth@cdup-rugby.example.pt",
+      "fees": "€25 / month",
+      "description": "The biggest rugby club in the north, with a strong youth program and regular beginner days."
+    },
+    {
+      "id": 9,
+      "name": "Académica Rugby",
+      "city": "Coimbra",
+      "ageGroups": [
+        "U12",
+        "U14",
+        "U16",
+        "U18"
+      ],
+      "trainingDays": "Tuesday and Thursday, 18:00",
+      "beginners": true,
+      "address": "Estádio Universitário de Coimbra, Coimbra",
+      "coach": "youth@academica-rugby.example.pt",
+      "fees": "€20 / month",
+      "description": "A traditional student club in Coimbra that loves bringing new young players into the sport."
+    },
+    {
+      "id": 10,
+      "name": "RC Lousã",
+      "city": "Lousã",
+      "ageGroups": [
+        "U8",
+        "U10",
+        "U12",
+        "U14",
+        "U16"
+      ],
+      "trainingDays": "Wednesday and Saturday, 10:00",
+      "beginners": true,
+      "address": "Campo Municipal da Lousã, Lousã",
+      "coach": "youth@rc-lousa.example.pt",
+      "fees": "€15 / month",
+      "description": "A small-town club where everyone knows each other, perfect for first steps in rugby."
+    },
+    {
+      "id": 11,
+      "name": "Os Montemorenses",
+      "city": "Montemor-o-Novo",
+      "ageGroups": [
+        "U12",
+        "U14",
+        "U16",
+        "U18"
+      ],
+      "trainingDays": "Tuesday and Friday, 18:30",
+      "beginners": true,
+      "address": "Campo de Rugby de Montemor-o-Novo, Montemor-o-Novo",
+      "coach": "youth@os-montemorenses.example.pt",
+      "fees": "€15 / month",
+      "description": "A passionate Alentejo club with a strong community and open doors for beginners."
+    },
+    {
+      "id": 12,
+      "name": "Évora Rugby Clube",
+      "city": "Évora",
+      "ageGroups": [
+        "U10",
+        "U12",
+        "U14",
+        "U16"
+      ],
+      "trainingDays": "Monday and Thursday, 18:00",
+      "beginners": true,
+      "address": "Complexo Desportivo de Évora, Évora",
+      "coach": "youth@evora-rugby-clube.example.pt",
+      "fees": "€15 / month",
+      "description": "The main club in Évora, with relaxed youth training focused on learning and fun."
+    },
+    {
+      "id": 13,
+      "name": "Setúbal Rugby",
+      "city": "Setúbal",
+      "ageGroups": [
+        "U10",
+        "U12",
+        "U14",
+        "U16",
+        "U18"
+      ],
+      "trainingDays": "Tuesday and Thursday, 18:30",
+      "beginners": true,
+      "address": "Complexo Municipal de Setúbal, Setúbal",
+      "coach": "youth@setúbal-rugby.example.pt",
+      "fees": "€20 / month",
+      "description": "A club south of Lisbon that is building its youth teams and is always looking for new players."
+    },
+    {
+      "id": 14,
+      "name": "RC Santarém",
+      "city": "Santarém",
+      "ageGroups": [
+        "U12",
+        "U14",
+        "U16"
+      ],
+      "trainingDays": "Wednesday and Friday, 18:00",
+      "beginners": true,
+      "address": "Campo Municipal de Santarém, Santarém",
+      "coach": "youth@rc-santarem.example.pt",
+      "fees": "€15 / month",
+      "description": "A friendly Ribatejo club that runs regular open sessions for kids who want to try rugby."
+    },
+    {
+      "id": 15,
+      "name": "Caldas Rugby Clube",
+      "city": "Caldas da Rainha",
+      "ageGroups": [
+        "U14",
+        "U16",
+        "U18"
+      ],
+      "trainingDays": "Tuesday and Thursday, 19:00",
+      "beginners": false,
+      "address": "Campo de Rugby das Caldas da Rainha, Caldas da Rainha",
+      "coach": "youth@caldas-rugby-clube.example.pt",
+      "fees": "€20 / month",
+      "description": "A competitive club in the Oeste region, best suited to players with some experience."
+    },
+    {
+      "id": 16,
+      "name": "RC Loulé",
+      "city": "Loulé",
+      "ageGroups": [
+        "U8",
+        "U10",
+        "U12",
+        "U14",
+        "U16",
+        "U18"
+      ],
+      "trainingDays": "Monday and Wednesday, 18:30",
+      "beginners": true,
+      "address": "Estádio Municipal de Loulé, Loulé",
+      "coach": "youth@rc-loule.example.pt",
+      "fees": "€20 / month",
+      "description": "The leading club in the Algarve, with teams for all ages and a warm welcome for beginners."
+    },
+    {
+      "id": 17,
+      "name": "Rugby Clube de Braga",
+      "city": "Braga",
+      "ageGroups": [
+        "U10",
+        "U12",
+        "U14",
+        "U16"
+      ],
+      "trainingDays": "Tuesday and Friday, 18:00",
+      "beginners": true,
+      "address": "Complexo Desportivo de Braga, Braga",
+      "coach": "youth@rugby-clube-de-braga.example.pt",
+      "fees": "€20 / month",
+      "description": "A young, energetic club in the Minho region that is growing fast thanks to new youth players."
+    }
+  ]
+}
