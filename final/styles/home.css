@@ -38,14 +38,14 @@ main {
 }
 
 .benefit {
-    background-color: #ffffff;
+    background-color: var(--white);
     padding: 1rem;
     border-top: 4px solid var(--pitch);
     margin-bottom: 1rem;
 }
 
-.club-card {
-    background-color: #ffffff;
+.featured-card {
+    background-color: var(--white);
     padding: 1rem;
     border-left: 6px solid var(--gold);
 }

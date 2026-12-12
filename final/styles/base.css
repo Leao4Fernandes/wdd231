@@ -11,6 +11,10 @@
     /* buttons, badges, favorites */
     --text: #222222;
     /* body text */
+    --white: #FFFFFF;
+    /* cards */
+    --grey: #E0E0E0;
+    /* neutral badge */
 }
 
 * {
@@ -67,7 +71,7 @@ nav {
     height: 56px;
     padding: 0;
     color: var(--chalk);
-    background: transparent;
+    background: none;
     border: 0;
     cursor: pointer;
 }
@@ -165,10 +169,3 @@ nav {
     }
 }
 
-
-.hero picture,
-.hero img {
-    display: block;
-    width: 100%;
-    height: auto;
-}
